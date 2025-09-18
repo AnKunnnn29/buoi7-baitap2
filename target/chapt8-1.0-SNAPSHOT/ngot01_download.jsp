@@ -7,12 +7,12 @@
 <html>
 <head>
     <meta charset="utf-8">
-    <title>Ngọt - Lần </title>
+    <title>Ngọt - Lần Cuoi </title>
     <link rel="stylesheet" href="styles/main.css" type="text/css"/>
 </head>
 <body>
 
-<h1>Album: Chillies – Qua Khung Cửa Sổ</h1>
+<h1>Album: Ngot - Lan Cuoi</h1>
 
 Cuối<c:if test="${not empty sessionScope.user}">
     <p>Xin chào, <c:out value="${sessionScope.user.firstName}"/> <c:out value="${sessionScope.user.lastName}"/>!</p>
